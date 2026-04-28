@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Landing -->
+  <div id="loadingScreen" class="loading-screen">
+    <h1>🪻 Your Career Counsellor 🪻</h1>
+    <button class="predict-btn" onclick="startQuiz()">Start</button>
+  </div>
+
+  <!-- Question -->
+  <div id="questionContainer" class="question-container">
+    <div class="question-card">
+      <h1>🎓 Your Career Counsellor </h1>
+       <label for="interests" class="question-text">
+        🌺 Hi there! I’m your friendly Career Counsellor <br>
+        🌻 Please share your favourite subjects or topics you’d love to study deeply about
+      </label>
+      <textarea id="interests" placeholder="e.g., Astronomy, Biology, Design..."></textarea>
+      <button class="next-btn" onclick="processInput()">⚡️ Find My Career Path</button>
+    </div>
+  </div>
+
+  <!-- Processing -->
+  <div id="processingScreen" class="loading-screen">
+    <h2 class="processing-text">🧸 Processing your interests... Please wait</h2>
+  </div>
+
+  <!-- Result -->
+  <div id="resultScreen" class="result">
+    <h2 class="result-title">✨ Your Career Guidance</h2>
+    <div id="careerResults"></div>
+  </div>
+</body>
+</html>
